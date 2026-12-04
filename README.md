@@ -1,16 +1,76 @@
-# Guidance-Law-for-UAV-Surveillance
+# \# Guidance Law for UAV Surveillance — Vector-Field Tracking \& Obstacle Avoidance
 
+# 
 
-https://github.com/user-attachments/assets/4c1ba1af-0a39-407c-9df6-5f0710399563
+# Lyapunov-stable vector-field guidance law on \*\*Lamé (superellipse) curves\*\* coupled with \*\*fluid-inspired tangential vector-field obstacle avoidance\*\* for autonomous fixed-wing/VTOL UAV perimeter surveillance in MATLAB.
 
+# 
 
+# \## Overview \& Guidance Architecture
 
-https://github.com/user-attachments/assets/6b6b090a-fdab-4d64-9542-7f29dbc2c6c2
+# 
 
+# Perimeter and area surveillance missions frequently require tracking sharp-cornered rectangular or polygonal boundaries without aggressive turn-rate saturation. This repository implements a unified guidance framework combining:
 
+# 
 
-https://github.com/user-attachments/assets/c4561863-f71d-4dac-9c5c-6715613e5759
+# \* \*\*Lamé-Curve Vector-Field Guidance:\*\* Parameterizes smooth superellipse surveillance orbits ($\\vert{}x/a\\vert{}^n + \\vert{}y/b\\vert{}^n = 1$) with global asymptotic convergence guaranteed via Lyapunov stability analysis.
 
+# \* \*\*Fluid-Inspired Tangential Obstacle Avoidance:\*\* Modulates the nominal guidance vector field smoothly around static and moving obstacles using tangential circulation terms, avoiding local minima and maintaining forward airspeed constraints.
 
+# \* \*\*Benchmark Comparisons:\*\* Evaluates tracking accuracy, control effort, and obstacle-clearance margins against classical reference vector-field guidance laws.
 
-https://github.com/user-attachments/assets/b3c08442-a826-4be4-97a3-e0d8d060e363
+# 
+
+# \## Simulation Videos
+
+# 
+
+# Recorded MATLAB simulation runs are stored locally in \[`results/Simulation\_videos/`](results/Simulation\_videos/):
+
+# 
+
+# | Run | File | Description |
+
+# | :--- | :--- | :--- |
+
+# | \*\*Simulation 1\*\* | \[`simulation\_1.mp4`](results/Simulation\_videos/simulation\_1.mp4) | Nominal Lamé-curve perimeter surveillance tracking |
+
+# | \*\*Simulation 2\*\* | \[`simulation\_2.mp4`](results/Simulation\_videos/simulation\_2.mp4) | Single/multi-obstacle avoidance maneuver along surveillance path |
+
+# | \*\*Simulation 3\*\* | \[`simulation\_3.mp4`](results/Simulation\_videos/simulation\_3.mp4) | Comparative trajectory tracking performance |
+
+# | \*\*Simulation 4\*\* | \[`simulation\_4.mp4`](results/Simulation\_videos/simulation\_4.mp4) | Comparative obstacle avoidance response |
+
+# 
+
+# \## Repository Structure
+
+# 
+
+# ```text
+
+# Guidance-Law-for-UAV-Surveillance/
+
+# ├── docs/                                            # Conference papers, derivations \& static plots
+
+# ├── src/
+
+# │   ├── Prposed\_model.m                              # Proposed Lamé-curve vector-field guidance \& obstacle avoidance
+
+# │   ├── mod\_obs.m                                    # Fluid-inspired tangential obstacle avoidance module
+
+# │   ├── reference\_model\_code.m                       # Baseline reference guidance law implementation
+
+# │   ├── comparision\_Trajectory\_tracking.m            # Cross-track error \& trajectory tracking benchmark script
+
+# │   └── comparision\_Obstacle\_Avoidance.m             # Obstacle clearance \& avoidance comparison script
+
+# ├── results/
+
+# │   └── Simulation\_videos/                           # Recorded trajectory \& obstacle-avoidance animations (.mp4)
+
+# ├── .gitignore
+
+# └── README.md
+
