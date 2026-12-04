@@ -50,7 +50,7 @@ Guidance-Law-for-UAV-Surveillance/
 ### Peer-Reviewed Conference Papers
 
 * **IEEE SPACE 2026** — P. P. Madure, G. Khurd, S. Pal, and S. Hota, *"Guidance Law for Surveillance by UAVs,"* in **2026 3rd IEEE International Conference on Space, Aerospace & Defence (IEEE SPACE)**, Bangalore, India, July 19–21, 2026.  
-  [[Paper PDF](docs/IEEE_SPACE_2026_UAV_Surveillance.pdf)] | [[IEEE Xplore](https://doi.org/10.1109/YOUR_DOI_HERE)]
+  [[Paper PDF](docs/IEEE_SPACE_2026_UAV_Surveillance.pdf)] |
 
 <details>
 <summary><b>Cite (BibTeX)</b></summary>
