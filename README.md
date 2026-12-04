@@ -11,19 +11,23 @@ Lyapunov-stable vector-field guidance law on **Lamé (superellipse) curves** cou
 
 ## Simulation Demonstrations
 
-All simulation videos are stored locally in [`results/Simulation_videos/`](results/Simulation_videos/) and embedded below:
+Downloadable `.mp4` recordings are stored in [`results/Simulation_videos/`](results/Simulation_videos/):
 
-### 1. Lamé-Curve Perimeter Surveillance & Obstacle Avoidance
-https://github.com/Parth-Madure/Guidance-Law-for-UAV-Surveillance/blob/main/results/Simulation_videos/simulation_1.mp4
+### 1. Lamé-Curve Perimeter Surveillance & Obstacle Avoidance ([`simulation_1.mp4`](results/Simulation_videos/simulation_1.mp4))
 
-### 2. Multi-Obstacle Avoidance Maneuver
-https://github.com/Parth-Madure/Guidance-Law-for-UAV-Surveillance/blob/main/results/Simulation_videos/simulation_2.mp4
+https://github.com/user-attachments/assets/4c1ba1af-0a39-407c-9df6-5f0710399563
 
-### 3. Comparative Trajectory Tracking Benchmark
-https://github.com/Parth-Madure/Guidance-Law-for-UAV-Surveillance/blob/main/results/Simulation_videos/simulation_3.mp4
+### 2. Multi-Obstacle Avoidance Maneuver ([`simulation_2.mp4`](results/Simulation_videos/simulation_2.mp4))
 
-### 4. Comparative Obstacle Avoidance Benchmark
-https://github.com/Parth-Madure/Guidance-Law-for-UAV-Surveillance/blob/main/results/Simulation_videos/simulation_4.mp4
+https://github.com/user-attachments/assets/6b6b090a-fdab-4d64-9542-7f29dbc2c6c2
+
+### 3. Comparative Trajectory Tracking Benchmark ([`simulation_3.mp4`](results/Simulation_videos/simulation_3.mp4))
+
+https://github.com/user-attachments/assets/c4561863-f71d-4dac-9c5c-6715613e5759
+
+### 4. Comparative Obstacle Avoidance Benchmark ([`simulation_4.mp4`](results/Simulation_videos/simulation_4.mp4))
+
+https://github.com/user-attachments/assets/b3c08442-a826-4be4-97a3-e0d8d060e363
 
 ## Repository Structure
 
@@ -40,3 +44,23 @@ Guidance-Law-for-UAV-Surveillance/
 │   └── Simulation_videos/                           # Recorded 2D/3D trajectory & obstacle-avoidance runs (.mp4)
 ├── .gitignore
 └── README.md
+
+## Publications & Author
+
+### Peer-Reviewed Conference Papers
+
+* **IEEE SPACE 2026** — P. P. Madure, G. Khurd, S. Pal, and S. Hota, *"Guidance Law for Surveillance by UAVs,"* in **2026 3rd IEEE International Conference on Space, Aerospace & Defence (IEEE SPACE)**, Bangalore, India, July 19–21, 2026.  
+  [[Paper PDF](docs/IEEE_SPACE_2026_UAV_Surveillance.pdf)] | [[IEEE Xplore](https://doi.org/10.1109/YOUR_DOI_HERE)]
+
+<details>
+<summary><b>Cite (BibTeX)</b></summary>
+
+```bibtex
+@inproceedings{madure2026guidance,
+  author    = {Madure, Parth Prashant and Khurd, Gururaj and Pal, Sayantan and Hota, Sikha},
+  title     = {Guidance Law for Surveillance by UAVs},
+  booktitle = {2026 3rd IEEE International Conference on Space, Aerospace \& Defence (IEEE SPACE)},
+  year      = {2026},
+  address   = {Bangalore, India},
+  month     = {July}
+}
